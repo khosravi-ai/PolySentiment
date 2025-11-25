@@ -247,13 +247,3 @@ class RobertaOutput(BaseModel):
   Very short or ambiguous text may trigger a detection error.
 
 ---
-
-## Suggested Improvements
-
-* Batch prediction endpoint
-* Model output caching
-* Automated tests (unit + integration)
-* Docker and CI/CD setup
-* Model registry or environment variable-based model paths
-
----
